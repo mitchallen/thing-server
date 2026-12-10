@@ -98,8 +98,8 @@ Run `gh issue list` for the current state. There are currently no open issues.
   one process (as the tests build) every app served the last-built spec. `c8` is the
   Cucumber coverage tool; don't drop it to cut Dependabot noise (Node's
   built-in coverage only works with `node:test`).
-  `overrides.c8` in `package.json` pins `glob` ^14.0.3 and `minimatch` ^11.0.4
-  inside c8's tree only (added 2026-11-02): c8 12.0.0 → `test-exclude` 8.0.0
+  `overrides.c8` in `package.json` pins `glob` ^14.0.6 and `minimatch` ^11.0.8
+  inside c8's tree only (added 2026-11-02, raised 2026-12-10): c8 12.0.0 → `test-exclude` 8.0.0
   pulled vulnerable `glob` 13 / `minimatch` 10 (GHSA-3g3m-2fjr-6pw4,
   GHSA-g3hv-75wg-m249), failing `npm audit` and Dependabot's security update
   with no upstream fix. Verified the include/exclude globs and the 100% gate
